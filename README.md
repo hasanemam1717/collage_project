@@ -1,8 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Department of Marketing - Fullstack Next.js Website
+
+A modern, fullstack marketing department website built with **Next.js 16**, **TypeScript**, and **Tailwind CSS v4**.
+
+## Pages
+
+- **Home** - Landing page with hero section, about preview, services, team, blog preview, and contact form
+- **About** - Mission, vision, values, and department statistics
+- **Services** - Six marketing services with detailed descriptions
+- **Team** - Department faculty and staff profiles
+- **Blog** - Marketing insights and articles with category filters
+- **Contact** - Contact form with validation and contact information
+
+## Features
+
+- ✅ Responsive design with mobile hamburger menu
+- ✅ Gradient hero section with call-to-action buttons
+- ✅ Services grid with hover effects
+- ✅ Team member profiles with avatar placeholders
+- ✅ Blog section with post previews and categories
+- ✅ Contact form with client-side validation
+- ✅ API routes for contact form submissions and blog data
+- ✅ Social media links in footer
+- ✅ Modern UI with Tailwind CSS animations and transitions
+
+## Tech Stack
+
+- **Framework:** Next.js 16.2 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Fonts:** Geist (Geist Sans & Geist Mono)
 
 ## Getting Started
-
-First, run the development server:
 
 ```bash
 npm run dev
